@@ -40,25 +40,25 @@ function sample(
 
 export const projects: Project[] = [
   /* ---------- LONG FORM ---------- */
-  sample("yt-01", "YouTube Explainer 01", "long", "youtube-explainers", "00:00", { video: "/videos/yt-1.mp4", placeholder: false }),
-  sample("yt-02", "YouTube Explainer 02", "long", "youtube-explainers", "00:00", { video: "/videos/yt-2.mp4", placeholder: false }),
+  sample("yt-01", "YouTube Explainer 01", "long", "youtube-explainers", "00:00", { video: "/videos/Yt-1.mp4", placeholder: false }),
+  sample("yt-02", "YouTube Explainer 02", "long", "youtube-explainers", "00:00", { video: "/videos/Yt-2.mp4", placeholder: false }),
 
-  sample("doc-01", "Documentary Explainer 01", "long", "documentary-explainers", "00:00", { video: "/videos/doc-1.mp4", placeholder: false }),
-  sample("doc-02", "Documentary Explainer 02", "long", "documentary-explainers", "00:00", { video: "/videos/doc-2.mp4", placeholder: false }),
+  sample("doc-01", "Documentary Explainer 01", "long", "documentary-explainers", "00:00", { video: "/videos/Doc-1.mp4", placeholder: false }),
+  sample("doc-02", "Documentary Explainer 02", "long", "documentary-explainers", "00:00", { video: "/videos/Doc-2.mp4", placeholder: false }),
 
-  sample("map-01", "Map-Based Explainer 01", "long", "map-geopolitical", "00:00", { video: "/videos/map-1.mp4", placeholder: false }),
-  sample("map-02", "Map-Based Explainer 02", "long", "map-geopolitical", "00:00", { video: "/videos/map-2.mp4", placeholder: false }),
+  sample("map-01", "Map-Based Explainer 01", "long", "map-geopolitical", "00:00", { video: "/videos/Map-1.mp4", placeholder: false }),
+  sample("map-02", "Map-Based Explainer 02", "long", "map-geopolitical", "00:00", { video: "/videos/Map-2.mp4", placeholder: false }),
 
   sample("anim-01", "2D Animation and Sound 01", "long", "animation-sound", "00:00", { video: "/videos/anim-1.mp4", placeholder: false }),
   sample("anim-02", "2D Animation and Sound 02", "long", "animation-sound", "00:00", { video: "/videos/anim-2.mp4", placeholder: false }),
 
   /* ---------- SHORT FORM (reels) ---------- */
-  sample("reel-01", "Reel 01", "short", "personal-branding", "00:30", { video: "/videos/reel-1.mp4", placeholder: false }),
-  sample("reel-02", "Reel 02", "short", "educational", "00:45", { video: "/videos/reel-2.mp4", placeholder: false }),
-  sample("reel-03", "Reel 03", "short", "business-creative", "00:25", { video: "/videos/reel-3.mp4", placeholder: false }),
-  sample("reel-04", "Reel 04", "short", "personal-branding", "00:40", { video: "/videos/reel-4.mp4", placeholder: false }),
-  sample("reel-05", "Reel 05", "short", "educational", "00:35", { video: "/videos/reel-5.mp4", placeholder: false }),
-  sample("reel-06", "Reel 06", "short", "business-creative", "00:30", { video: "/videos/reel-6.mp4", placeholder: false }),
-  sample("reel-07", "Reel 07", "short", "personal-branding", "00:28", { video: "/videos/reel-7.mp4", placeholder: false }),
-  sample("reel-08", "Reel 08", "short", "educational", "00:50", { video: "/videos/reel-8.mp4", placeholder: false }),
+  sample("reel-01", "Reel 01", "short", "personal-branding", "00:30", { video: "/videos/Reel-1.mp4", placeholder: false }),
+  sample("reel-02", "Reel 02", "short", "educational", "00:45", { video: "/videos/Reel-2.mp4", placeholder: false }),
+  sample("reel-03", "Reel 03", "short", "business-creative", "00:25", { video: "/videos/Reel-3.mp4", placeholder: false }),
+  sample("reel-04", "Reel 04", "short", "personal-branding", "00:40", { video: "/videos/Reel-4.mp4", placeholder: false }),
+  sample("reel-05", "Reel 05", "short", "educational", "00:35", { video: "/videos/Reel-5.mp4", placeholder: false }),
+  sample("reel-06", "Reel 06", "short", "business-creative", "00:30", { video: "/videos/Reel-6.mp4", placeholder: false }),
+  sample("reel-07", "Reel 07", "short", "personal-branding", "00:28", { video: "/videos/Reel-7.mp4", placeholder: false }),
+  sample("reel-08", "Reel 08", "short", "educational", "00:50", { video: "/videos/Reel-8.mp4", placeholder: false }),
 ];
