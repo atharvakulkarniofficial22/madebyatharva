@@ -40,7 +40,7 @@ function sample(
 
 export const projects: Project[] = [
   /* ---------- LONG FORM ---------- */
-  sample("yt-01", "YouTube Explainer 01", "long", "youtube-explainers", "00:00", { video: "/videos/Yt-1.mp4", placeholder: false }),
+  sample("yt-01", "YouTube Explainer 01", "long", "youtube-explainers", "00:00", { video: "/videos/yt-1.mp4", placeholder: false }),
   sample("yt-02", "YouTube Explainer 02", "long", "youtube-explainers", "00:00", { video: "/videos/Yt-2.mp4", placeholder: false }),
 
   sample("doc-01", "Documentary Explainer 01", "long", "documentary-explainers", "00:00", { video: "/videos/Doc-1.mp4", placeholder: false }),
@@ -60,5 +60,5 @@ export const projects: Project[] = [
   sample("reel-05", "Reel 05", "short", "educational", "00:35", { video: "/videos/Reel-5.mp4", placeholder: false }),
   sample("reel-06", "Reel 06", "short", "business-creative", "00:30", { video: "/videos/Reel-6.mp4", placeholder: false }),
   sample("reel-07", "Reel 07", "short", "personal-branding", "00:28", { video: "/videos/Reel-7.mp4", placeholder: false }),
-  sample("reel-08", "Reel 08", "short", "educational", "00:50", { video: "/videos/Reel-8.mp4", placeholder: false }),
+  sample("reel-08", "Reel 08", "short", "educational", "00:50", { video: "/videos/reel-8.mp4", placeholder: false }),
 ];
